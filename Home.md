@@ -100,7 +100,7 @@ END IF
 
 In this pseudocode, the weights and biases of the neural network are initialized with random integer values instead of floating-point values, and the backpropagation algorithm adjusts the weights and biases using integer logic. The performance metrics are also calculated using integer arithmetic. This allows the algorithm to be implemented on hardware with limited floating-point capabilities, such as microcontrollers or embedded systems.
 
-## expanded spot with a little bit of c code
+## expanded into c code
 to use only integers and no libraries, you'll have to implement some functions yourself and make some approximations.
 Please note that this integer-based implementation is just an approximation and will not perform as well as a floating-point implementation. 
 Additionally, you'll need to define your train_data, train_labels, test_data, and test_labels before running the training and testing loops.

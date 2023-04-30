@@ -1,6 +1,7 @@
 ## chatgtp dump
 
-## explain as a series of steps the simplest deep learnign algorithm
+## explain as a series of steps the simplest deep learning algorithm
+
 ChatGPT
 
 Sure, here are the steps for the simplest deep learning algorithm:

@@ -100,6 +100,25 @@ END IF
 
 In this pseudocode, the weights and biases of the neural network are initialized with random integer values instead of floating-point values, and the backpropagation algorithm adjusts the weights and biases using integer logic. The performance metrics are also calculated using integer arithmetic. This allows the algorithm to be implemented on hardware with limited floating-point capabilities, such as microcontrollers or embedded systems.
 
+## key differences between the two:
+
+1. **Weight and Bias Initialization:**
+   - Original Snippet: The weights and biases are randomly assigned values in each layer.
+   - Modified Snippet: The weights and biases are randomly assigned integer values in each layer.
+
+2. **Backpropagation and Weight Updates:**
+   - Original Snippet: The weights and biases are adjusted in each layer using standard backpropagation and gradient descent methods.
+   - Modified Snippet: The weights and biases are adjusted in each layer using an integer logic approach. The details of this integer logic approach are not specified, but it suggests a different method for updating the weights and biases.
+
+3. **Performance Metrics Calculation:**
+   - Original Snippet: The performance metrics (e.g., accuracy) are calculated using standard arithmetic.
+   - Modified Snippet: The performance metrics are calculated using integer arithmetic.
+
+4. **Adjustment of Architecture and Parameters:**
+   - Both snippets have the same approach in adjusting the architecture and parameters of the neural network if the performance on the test data is unsatisfactory.
+
+In summary, the modified snippet introduces integer values for weight and bias initialization, integer logic for weight updates, and integer arithmetic for performance metric calculation. These modifications may indicate an alternative or specialized implementation that deviates from the conventional methods used in neural networks.
+
 ## expanded into c code
 to use only integers and no libraries, you'll have to implement some functions yourself and make some approximations.
 Please note that this integer-based implementation is just an approximation and will not perform as well as a floating-point implementation. 
